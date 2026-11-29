@@ -27,9 +27,8 @@ Le code appartient à l'entreprise et reste privé : chaque lien mène à une fi
 - [**SinalGo — Encaissement des coursiers**](https://github.com/faysal12369/sinalgo) — Application Android utilisée par les coursiers pour encaisser les règlements des clients à la livraison : scan du bon de livraison sur terminal Honeywell, saisie du paiement, signature du client et position GPS.
 - [**Impression d'étiquettes & codes-barres (Xprinter / TSPL)**](https://github.com/faysal12369/xprinter-label-printing) — Deux applications Flutter Desktop (Windows) pour l'étiquetage des produits sur imprimantes thermiques Xprinter.
 - [**SINAL ERP — Interface Flutter Web**](https://github.com/faysal12369/sinal-erp-flutter) — Front-end Flutter Web de l'ERP de l'entreprise (marchés publics, achats, stock, clients…), connecté à un backend PHP / MySQL.
-- [**TB Sinal — Tableau de bord commercial et financier**](https://github.com/faysal12369/tb-sinal-dashboard) — Application mobile de pilotage pour la direction : ventes, encaissements et créances en temps réel.
 
-Autres applications réalisées (code privé) : suivi des marchés publics (SCMC), réclamations clients, système RH, ordres de mission, portail de commande de verres pour opticiens, inventaire mobile, calculateur de fret, pointage ZKTeco. Contributions en équipe : SINAL Cartes (cartes de remise avec QR codes), nouvelle version de l'application de réclamations.
+Autres applications réalisées (code privé) : suivi des marchés publics (SCMC), réclamations clients, système RH, ordres de mission, inventaire mobile, calculateur de fret, pointage ZKTeco. Contributions en équipe : SINAL Cartes (cartes de remise avec QR codes), nouvelle version de l'application de réclamations.
 
 ## Contact
 
