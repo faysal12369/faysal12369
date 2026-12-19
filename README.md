@@ -1,35 +1,41 @@
 # Fayçal Gheroufella
 
-**Développeur PHP / Flutter — ERP & applications métier · Double compétence Informatique & Finance**
+**Flutter & PHP Developer — ERP, mobile and API systems · Finance background**
 
-Développeur chez SINAL (distribution de verres optiques, Algérie) depuis mai 2024, titulaire d'un **Master 2 en Audit et Comptabilité**. J'ai conçu et livré plus de 15 applications métier — web (PHP / MySQL), mobiles et desktop (Flutter, WinDev Mobile) — et j'intègre le matériel de terrain : terminaux Honeywell, imprimantes thermiques, pointeuses ZKTeco.
+Developer at SINAL (optical lens distribution, Algeria) since May 2024, with a **Master's degree in Audit and Accounting**. I have designed and shipped 15+ business applications — web (PHP / MySQL), mobile and desktop (Flutter, WinDev Mobile) — and I integrate field hardware: Honeywell terminals, thermal printers, ZKTeco time clocks.
 
-**Portfolio : [faysal12369.github.io/faysal](https://faysal12369.github.io/faysal/)** · **CV : [français](cv/CV_Faycal_Gheroufella_FR.pdf) · [English](cv/CV_Faycal_Gheroufella_EN.pdf)**
+📍 Algiers, Algeria (UTC+1) · **Open to relocation and remote work**
 
-## Technologies
+**Portfolio: [faysal12369.github.io/faysal](https://faysal12369.github.io/faysal/)** · **CV: [English](cv/CV_Faycal_Gheroufella_EN.pdf) · [Français](cv/CV_Faycal_Gheroufella_FR.pdf)**
 
-- **Backend & web** : PHP 8, API REST, JWT, MySQL / MariaDB, JavaScript
-- **Mobile & desktop** : Flutter / Dart (Android, Windows, Web), Riverpod, BLoC, Provider ; WinDev Mobile
-- **Intégration** : SDK Honeywell, impression TSPL (Xprinter), ZKTeco, HFSQL via ODBC
-- **Automatisation & IA** : n8n, agents Google Gemini
+## Tech stack
 
-## Code ouvert
+- **Mobile & desktop**: Flutter / Dart (Android, Windows, Web), Riverpod, go_router, dio; also BLoC, Provider; WinDev Mobile
+- **Backend & web**: PHP 8, REST APIs, JWT, MySQL / MariaDB, JavaScript
+- **Hardware integration**: Honeywell SDK, TSPL printing (Xprinter), ZKTeco, HFSQL via ODBC
+- **Automation & AI**: n8n, Google Gemini agents, Tesseract OCR
 
-- [**Déploiement**](https://github.com/faysal12369/deploiement) — Application Windows (Flutter) qui met à jour un site PHP + MySQL sur n'importe quel serveur : seuls les fichiers modifiés partent, les migrations s'appliquent une fois, simulation puis sauvegarde avant chaque déploiement, sans SSH.
-- [**CV Maker**](https://github.com/faysal12369/cv-maker) — Application Flutter de création de CV : 12 modèles, multilingue, export PDF.
+## Open source
 
-## Projets chez SINAL
+- [**Deploiement**](https://github.com/faysal12369/deploiement) — Windows app (Flutter) that deploys a PHP + MySQL site to any server: only changed files are sent, migrations run once, simulation then backup before every deployment, no SSH needed.
+- [**CV Maker**](https://github.com/faysal12369/cv-maker) — Flutter resume builder: 12 templates, multilingual (including Arabic), PDF export.
 
-Le code appartient à l'entreprise et reste privé : chaque lien mène à une fiche de présentation. Démonstration possible en entretien.
+## Projects at SINAL
 
-- [**ERP DS — Marchés publics, achats et logistique**](https://github.com/faysal12369/erp-ds) — projet d'équipe, **contributeur principal** : appels d'offres, lots, cautions, commandes, conteneurs, stock (145 tables, 18 rôles).
-- [**ERP DG — Moyens Généraux**](https://github.com/faysal12369/erp-dg) — projet d'équipe, **contributeur principal** : achats validés jusqu'au PDG, stock, trésorerie, missions, parc auto, RH, GED.
-- [**SinalGo — Encaissement des coursiers**](https://github.com/faysal12369/sinalgo) — Application Android utilisée par les coursiers pour encaisser les règlements des clients à la livraison : scan du bon de livraison sur terminal Honeywell, saisie du paiement, signature du client et position GPS.
-- [**Impression d'étiquettes & codes-barres (Xprinter / TSPL)**](https://github.com/faysal12369/xprinter-label-printing) — Deux applications Flutter Desktop (Windows) pour l'étiquetage des produits sur imprimantes thermiques Xprinter.
-- [**SINAL ERP — Interface Flutter Web**](https://github.com/faysal12369/sinal-erp-flutter) — Front-end Flutter Web de l'ERP de l'entreprise (marchés publics, achats, stock, clients…), connecté à un backend PHP / MySQL.
+The code belongs to the company and stays private: each link leads to a project overview. A demo is available on request.
 
-Autres applications réalisées (code privé) : suivi des marchés publics (SCMC), réclamations clients, système RH, ordres de mission, inventaire mobile, calculateur de fret, pointage ZKTeco. Contributions en équipe : SINAL Cartes (cartes de remise avec QR codes), nouvelle version de l'application de réclamations.
+- [**ERP DS — Public tenders, purchasing and logistics**](https://github.com/faysal12369/erp-ds) — team project, **main contributor**, now in its final stage before full rollout: tenders, lots, guarantees, purchase orders, containers, inventory (145 tables, 18 roles).
+- [**ERP DG — General services**](https://github.com/faysal12369/erp-dg) — team project, **main contributor**, used by ~200 employees: purchase requests approved up to the CEO, inventory, treasury, missions, vehicle fleet, HR, document management.
+- [**SinalGo — Courier payment collection**](https://github.com/faysal12369/sinalgo) — Android app used by couriers to collect customer payments on delivery: delivery-note scan on a Honeywell terminal, payment entry, customer signature and GPS position.
+- [**Label & barcode printing (Xprinter / TSPL)**](https://github.com/faysal12369/xprinter-label-printing) — two Flutter Desktop (Windows) apps for product labelling on Xprinter thermal printers.
+- [**SINAL ERP — Flutter Web front end**](https://github.com/faysal12369/sinal-erp-flutter) — Flutter Web front end of the company ERP (public tenders, purchasing, inventory, customers…), connected to a PHP / MySQL backend.
+
+Other applications (private code): tender tracking, customer claims, HR system, travel orders, mobile inventory, freight calculator, ZKTeco attendance.
 
 ## Contact
 
 gheroufellafaycal@gmail.com · [LinkedIn](https://linkedin.com/in/faysal-gheroufella-4a7969355)
+
+---
+
+*Version française : voir le [CV en français](cv/CV_Faycal_Gheroufella_FR.pdf). Développeur PHP / Flutter — ERP et applications métier, double compétence finance.*
